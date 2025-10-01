@@ -1,0 +1,45 @@
+# Test Authentication API
+
+### Register a new user
+POST http://localhost:5077/api/Customer/register
+Content-Type: application/json
+
+{
+  "name": "Test User",
+  "email": "test@gadgethub.com",
+  "phone": "+94 77 123 4567",
+  "password": "TestPassword123!"
+}
+
+### Login with the user
+POST http://localhost:5077/api/Customer/login
+Content-Type: application/json
+
+{
+  "email": "test@gadgethub.com",
+  "password": "TestPassword123!"
+}
+
+### Get user profile (requires token from login)
+GET http://localhost:5077/api/Customer
+Authorization: Bearer YOUR_TOKEN_HERE
+
+### Test Order Creation (authenticated)
+POST http://localhost:5077/api/Orders
+Content-Type: application/json
+Authorization: Bearer YOUR_TOKEN_HERE
+
+{
+  "customerName": "Test User",
+  "customerEmail": "test@gadgethub.com",
+  "customerPhone": "+94 77 123 4567",
+  "shippingAddress": "123 Test Street, Colombo, Sri Lanka",
+  "orderItems": [
+    {
+      "productSku": "IPHONE15-128GB",
+      "productName": "iPhone 15 128GB",
+      "quantity": 1,
+      "unitPrice": 1200.00
+    }
+  ]
+}

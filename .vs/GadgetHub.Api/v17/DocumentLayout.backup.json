@@ -1,0 +1,189 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\xampp\\htdocs\\GadgetHub\\GadgetHub.Api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9ACCF153-7ECF-4042-8C08-1A43411D08E2}|GadgetHub.Api.csproj|c:\\xampp\\htdocs\\gadgethub\\gadgethub.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ACCF153-7ECF-4042-8C08-1A43411D08E2}|GadgetHub.Api.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ACCF153-7ECF-4042-8C08-1A43411D08E2}|GadgetHub.Api.csproj|c:\\xampp\\htdocs\\gadgethub\\gadgethub.api\\models\\quotation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ACCF153-7ECF-4042-8C08-1A43411D08E2}|GadgetHub.Api.csproj|solutionrelative:models\\quotation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/GadgetHubDb/True/SqlTable/dbo.Users.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/GadgetHubDb/True/SqlTable/dbo.Orders.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ACCF153-7ECF-4042-8C08-1A43411D08E2}|GadgetHub.Api.csproj|c:\\xampp\\htdocs\\gadgethub\\gadgethub.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9ACCF153-7ECF-4042-8C08-1A43411D08E2}|GadgetHub.Api.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ACCF153-7ECF-4042-8C08-1A43411D08E2}|GadgetHub.Api.csproj|c:\\xampp\\htdocs\\gadgethub\\gadgethub.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9ACCF153-7ECF-4042-8C08-1A43411D08E2}|GadgetHub.Api.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ACCF153-7ECF-4042-8C08-1A43411D08E2}|GadgetHub.Api.csproj|c:\\xampp\\htdocs\\gadgethub\\gadgethub.api\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ACCF153-7ECF-4042-8C08-1A43411D08E2}|GadgetHub.Api.csproj|solutionrelative:services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ACCF153-7ECF-4042-8C08-1A43411D08E2}|GadgetHub.Api.csproj|c:\\xampp\\htdocs\\gadgethub\\gadgethub.api\\migrations\\20250731204649_updatedquotationschema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ACCF153-7ECF-4042-8C08-1A43411D08E2}|GadgetHub.Api.csproj|solutionrelative:migrations\\20250731204649_updatedquotationschema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ACCF153-7ECF-4042-8C08-1A43411D08E2}|GadgetHub.Api.csproj|c:\\xampp\\htdocs\\gadgethub\\gadgethub.api\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ACCF153-7ECF-4042-8C08-1A43411D08E2}|GadgetHub.Api.csproj|solutionrelative:services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ACCF153-7ECF-4042-8C08-1A43411D08E2}|GadgetHub.Api.csproj|c:\\xampp\\htdocs\\gadgethub\\gadgethub.api\\test-auth.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{9ACCF153-7ECF-4042-8C08-1A43411D08E2}|GadgetHub.Api.csproj|solutionrelative:test-auth.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ACCF153-7ECF-4042-8C08-1A43411D08E2}|GadgetHub.Api.csproj|c:\\xampp\\htdocs\\gadgethub\\gadgethub.api\\data\\gadgethubdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9ACCF153-7ECF-4042-8C08-1A43411D08E2}|GadgetHub.Api.csproj|solutionrelative:data\\gadgethubdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "dbo.Orders.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/GadgetHubDb/True/SqlTable/dbo.Orders.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/GadgetHubDb/True/SqlTable/dbo.Orders.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-08-07T16:39:44.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "dbo.Users.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/GadgetHubDb/True/SqlTable/dbo.Users.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/GadgetHubDb/True/SqlTable/dbo.Users.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-08-07T16:30:33.634Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Quotation.cs",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\GadgetHub\\GadgetHub.Api\\Models\\Quotation.cs",
+              "RelativeDocumentMoniker": "Models\\Quotation.cs",
+              "ToolTip": "C:\\xampp\\htdocs\\GadgetHub\\GadgetHub.Api\\Models\\Quotation.cs",
+              "RelativeToolTip": "Models\\Quotation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T10:17:23.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\GadgetHub\\GadgetHub.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\xampp\\htdocs\\GadgetHub\\GadgetHub.Api\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-03T17:44:07.606Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "OrderService.cs",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\GadgetHub\\GadgetHub.Api\\Services\\OrderService.cs",
+              "RelativeDocumentMoniker": "Services\\OrderService.cs",
+              "ToolTip": "C:\\xampp\\htdocs\\GadgetHub\\GadgetHub.Api\\Services\\OrderService.cs",
+              "RelativeToolTip": "Services\\OrderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T09:13:39.322Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\GadgetHub\\GadgetHub.Api\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\xampp\\htdocs\\GadgetHub\\GadgetHub.Api\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T17:50:38.494Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "20250731204649_UpdatedQuotationSchema.cs",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\GadgetHub\\GadgetHub.Api\\Migrations\\20250731204649_UpdatedQuotationSchema.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250731204649_UpdatedQuotationSchema.cs",
+              "ToolTip": "C:\\xampp\\htdocs\\GadgetHub\\GadgetHub.Api\\Migrations\\20250731204649_UpdatedQuotationSchema.cs",
+              "RelativeToolTip": "Migrations\\20250731204649_UpdatedQuotationSchema.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T07:59:08.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\GadgetHub\\GadgetHub.Api\\Services\\EmailService.cs",
+              "RelativeDocumentMoniker": "Services\\EmailService.cs",
+              "ToolTip": "C:\\xampp\\htdocs\\GadgetHub\\GadgetHub.Api\\Services\\EmailService.cs",
+              "RelativeToolTip": "Services\\EmailService.cs",
+              "ViewState": "AgIAAJABAAAAAAAAAAAcwL4BAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T07:12:24.212Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\GadgetHub\\GadgetHub.Api\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\xampp\\htdocs\\GadgetHub\\GadgetHub.Api\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-04T06:52:12.446Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "test-auth.http",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\GadgetHub\\GadgetHub.Api\\test-auth.http",
+              "RelativeDocumentMoniker": "test-auth.http",
+              "ToolTip": "C:\\xampp\\htdocs\\GadgetHub\\GadgetHub.Api\\test-auth.http",
+              "RelativeToolTip": "test-auth.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-08-03T17:50:39.343Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "GadgetHubDbContext.cs",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\GadgetHub\\GadgetHub.Api\\Data\\GadgetHubDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\GadgetHubDbContext.cs",
+              "ToolTip": "C:\\xampp\\htdocs\\GadgetHub\\GadgetHub.Api\\Data\\GadgetHubDbContext.cs",
+              "RelativeToolTip": "Data\\GadgetHubDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T17:42:36.718Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

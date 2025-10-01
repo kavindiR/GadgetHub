@@ -1,0 +1,681 @@
+D:\Gadget Hub New\GadgetHub.Api\obj\Debug\net9.0\GadgetHub.Api.csproj.AssemblyReference.cache
+D:\Gadget Hub New\GadgetHub.Api\obj\Debug\net9.0\GadgetHub.Api.GeneratedMSBuildEditorConfig.editorconfig
+D:\Gadget Hub New\GadgetHub.Api\obj\Debug\net9.0\GadgetHub.Api.AssemblyInfoInputs.cache
+D:\Gadget Hub New\GadgetHub.Api\obj\Debug\net9.0\GadgetHub.Api.AssemblyInfo.cs
+D:\Gadget Hub New\GadgetHub.Api\obj\Debug\net9.0\GadgetHub.Api.csproj.CoreCompileInputs.cache
+D:\Gadget Hub New\GadgetHub.Api\obj\Debug\net9.0\GadgetHub.Api.MvcApplicationPartsAssemblyInfo.cs
+D:\Gadget Hub New\GadgetHub.Api\obj\Debug\net9.0\GadgetHub.Api.MvcApplicationPartsAssemblyInfo.cache
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\appsettings.Development.json
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\appsettings.json
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\GadgetHub.Api.staticwebassets.endpoints.json
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\GadgetHub.Api.exe
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\GadgetHub.Api.deps.json
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\GadgetHub.Api.runtimeconfig.json
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\GadgetHub.Api.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\GadgetHub.Api.pdb
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\AutoMapper.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\AutoMapper.Extensions.Microsoft.DependencyInjection.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\Azure.Core.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\Azure.Identity.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\Humanizer.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\Microsoft.OpenApi.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\Mono.TextTemplating.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\System.ClientModel.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\System.CodeDom.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\System.Composition.Convention.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\System.Composition.Hosting.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\System.Composition.Runtime.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\System.Composition.TypedParts.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\System.Drawing.Common.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\System.Formats.Asn1.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\System.Memory.Data.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\System.Runtime.Caching.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\System.Security.Permissions.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\System.Text.Json.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\System.Windows.Extensions.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\Gadget Hub New\GadgetHub.Api\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\Gadget Hub New\GadgetHub.Api\obj\Debug\net9.0\scopedcss\bundle\GadgetHub.Api.styles.css
+D:\Gadget Hub New\GadgetHub.Api\obj\Debug\net9.0\staticwebassets.build.json
+D:\Gadget Hub New\GadgetHub.Api\obj\Debug\net9.0\staticwebassets.development.json
+D:\Gadget Hub New\GadgetHub.Api\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\Gadget Hub New\GadgetHub.Api\obj\Debug\net9.0\staticwebassets\msbuild.GadgetHub.Api.Microsoft.AspNetCore.StaticWebAssets.props
+D:\Gadget Hub New\GadgetHub.Api\obj\Debug\net9.0\staticwebassets\msbuild.GadgetHub.Api.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+D:\Gadget Hub New\GadgetHub.Api\obj\Debug\net9.0\staticwebassets\msbuild.build.GadgetHub.Api.props
+D:\Gadget Hub New\GadgetHub.Api\obj\Debug\net9.0\staticwebassets\msbuild.buildMultiTargeting.GadgetHub.Api.props
+D:\Gadget Hub New\GadgetHub.Api\obj\Debug\net9.0\staticwebassets\msbuild.buildTransitive.GadgetHub.Api.props
+D:\Gadget Hub New\GadgetHub.Api\obj\Debug\net9.0\staticwebassets.pack.json
+D:\Gadget Hub New\GadgetHub.Api\obj\Debug\net9.0\GadgetHu.6AD35B05.Up2Date
+D:\Gadget Hub New\GadgetHub.Api\obj\Debug\net9.0\GadgetHub.Api.dll
+D:\Gadget Hub New\GadgetHub.Api\obj\Debug\net9.0\refint\GadgetHub.Api.dll
+D:\Gadget Hub New\GadgetHub.Api\obj\Debug\net9.0\GadgetHub.Api.pdb
+D:\Gadget Hub New\GadgetHub.Api\obj\Debug\net9.0\GadgetHub.Api.genruntimeconfig.cache
+D:\Gadget Hub New\GadgetHub.Api\obj\Debug\net9.0\ref\GadgetHub.Api.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\obj\Debug\net9.0\GadgetHub.Api.csproj.AssemblyReference.cache
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\obj\Debug\net9.0\GadgetHub.Api.GeneratedMSBuildEditorConfig.editorconfig
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\obj\Debug\net9.0\GadgetHub.Api.AssemblyInfoInputs.cache
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\obj\Debug\net9.0\GadgetHub.Api.AssemblyInfo.cs
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\obj\Debug\net9.0\GadgetHub.Api.csproj.CoreCompileInputs.cache
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\obj\Debug\net9.0\GadgetHub.Api.MvcApplicationPartsAssemblyInfo.cs
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\obj\Debug\net9.0\GadgetHub.Api.MvcApplicationPartsAssemblyInfo.cache
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\obj\Debug\net9.0\GadgetHub.Api.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\obj\Debug\net9.0\refint\GadgetHub.Api.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\obj\Debug\net9.0\GadgetHub.Api.pdb
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\appsettings.Development.json
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\GadgetHub.Api.staticwebassets.endpoints.json
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\appsettings.json
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\GadgetHub.Api.exe
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\GadgetHub.Api.deps.json
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\GadgetHub.Api.runtimeconfig.json
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\GadgetHub.Api.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\GadgetHub.Api.pdb
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\AutoMapper.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\AutoMapper.Extensions.Microsoft.DependencyInjection.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Azure.Core.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Azure.Identity.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Humanizer.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.OpenApi.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Mono.TextTemplating.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\System.ClientModel.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\System.CodeDom.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\System.Composition.Convention.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\System.Composition.Hosting.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\System.Composition.Runtime.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\System.Composition.TypedParts.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\System.Drawing.Common.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\System.Formats.Asn1.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\System.Memory.Data.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\System.Runtime.Caching.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\System.Security.Permissions.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\System.Text.Json.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\System.Windows.Extensions.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\obj\Debug\net9.0\scopedcss\bundle\GadgetHub.Api.styles.css
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\obj\Debug\net9.0\staticwebassets.build.json
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\obj\Debug\net9.0\staticwebassets.development.json
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\obj\Debug\net9.0\staticwebassets\msbuild.GadgetHub.Api.Microsoft.AspNetCore.StaticWebAssets.props
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\obj\Debug\net9.0\staticwebassets\msbuild.GadgetHub.Api.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\obj\Debug\net9.0\staticwebassets\msbuild.build.GadgetHub.Api.props
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\obj\Debug\net9.0\staticwebassets\msbuild.buildMultiTargeting.GadgetHub.Api.props
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\obj\Debug\net9.0\staticwebassets\msbuild.buildTransitive.GadgetHub.Api.props
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\obj\Debug\net9.0\staticwebassets.pack.json
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\obj\Debug\net9.0\GadgetHu.6AD35B05.Up2Date
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\obj\Debug\net9.0\GadgetHub.Api.genruntimeconfig.cache
+D:\Personal Projects\Fnal GadgetHub\GadgetHub.Api\obj\Debug\net9.0\ref\GadgetHub.Api.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\appsettings.Development.json
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\appsettings.json
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\GadgetHub.Api.staticwebassets.endpoints.json
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\GadgetHub.Api.exe
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\GadgetHub.Api.deps.json
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\GadgetHub.Api.runtimeconfig.json
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\GadgetHub.Api.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\GadgetHub.Api.pdb
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\AutoMapper.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\AutoMapper.Extensions.Microsoft.DependencyInjection.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Azure.Core.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Azure.Identity.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Humanizer.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.OpenApi.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Mono.TextTemplating.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\System.ClientModel.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\System.CodeDom.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\System.Composition.Convention.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\System.Composition.Hosting.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\System.Composition.Runtime.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\System.Composition.TypedParts.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\System.Drawing.Common.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\System.Formats.Asn1.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\System.Memory.Data.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\System.Runtime.Caching.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\System.Security.Permissions.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\System.Text.Json.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\System.Windows.Extensions.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\obj\Debug\net9.0\GadgetHub.Api.csproj.AssemblyReference.cache
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\obj\Debug\net9.0\GadgetHub.Api.GeneratedMSBuildEditorConfig.editorconfig
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\obj\Debug\net9.0\GadgetHub.Api.AssemblyInfoInputs.cache
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\obj\Debug\net9.0\GadgetHub.Api.AssemblyInfo.cs
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\obj\Debug\net9.0\GadgetHub.Api.csproj.CoreCompileInputs.cache
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\obj\Debug\net9.0\GadgetHub.Api.MvcApplicationPartsAssemblyInfo.cs
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\obj\Debug\net9.0\GadgetHub.Api.MvcApplicationPartsAssemblyInfo.cache
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\obj\Debug\net9.0\rjimswa.dswa.cache.json
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\obj\Debug\net9.0\scopedcss\bundle\GadgetHub.Api.styles.css
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\obj\Debug\net9.0\staticwebassets.build.json
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\obj\Debug\net9.0\staticwebassets.build.json.cache
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\obj\Debug\net9.0\staticwebassets.development.json
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\obj\Debug\net9.0\GadgetHu.6AD35B05.Up2Date
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\obj\Debug\net9.0\GadgetHub.Api.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\obj\Debug\net9.0\refint\GadgetHub.Api.dll
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\obj\Debug\net9.0\GadgetHub.Api.pdb
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\obj\Debug\net9.0\GadgetHub.Api.genruntimeconfig.cache
+D:\CMU\OneDrive - Cardiff Metropolitan University\Desktop\SOC\Final\Fnal GadgetHub\GadgetHub.Api\obj\Debug\net9.0\ref\GadgetHub.Api.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\appsettings.Development.json
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\appsettings.json
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\GadgetHub.Api.staticwebassets.endpoints.json
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\GadgetHub.Api.exe
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\GadgetHub.Api.deps.json
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\GadgetHub.Api.runtimeconfig.json
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\GadgetHub.Api.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\GadgetHub.Api.pdb
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\AutoMapper.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\AutoMapper.Extensions.Microsoft.DependencyInjection.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Azure.Core.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Azure.Identity.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Humanizer.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.OpenApi.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Mono.TextTemplating.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\System.ClientModel.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\System.CodeDom.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\System.Composition.Convention.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\System.Composition.Hosting.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\System.Composition.Runtime.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\System.Composition.TypedParts.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\System.Drawing.Common.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\System.Memory.Data.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\System.Runtime.Caching.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\System.Security.Permissions.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\System.Windows.Extensions.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\obj\Debug\net9.0\GadgetHub.Api.csproj.AssemblyReference.cache
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\obj\Debug\net9.0\GadgetHub.Api.GeneratedMSBuildEditorConfig.editorconfig
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\obj\Debug\net9.0\GadgetHub.Api.AssemblyInfoInputs.cache
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\obj\Debug\net9.0\GadgetHub.Api.AssemblyInfo.cs
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\obj\Debug\net9.0\GadgetHub.Api.csproj.CoreCompileInputs.cache
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\obj\Debug\net9.0\GadgetHub.Api.MvcApplicationPartsAssemblyInfo.cs
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\obj\Debug\net9.0\GadgetHub.Api.MvcApplicationPartsAssemblyInfo.cache
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\obj\Debug\net9.0\scopedcss\bundle\GadgetHub.Api.styles.css
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\obj\Debug\net9.0\staticwebassets.build.json
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\obj\Debug\net9.0\staticwebassets.development.json
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\obj\Debug\net9.0\GadgetHu.6AD35B05.Up2Date
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\obj\Debug\net9.0\GadgetHub.Api.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\obj\Debug\net9.0\refint\GadgetHub.Api.dll
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\obj\Debug\net9.0\GadgetHub.Api.pdb
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\obj\Debug\net9.0\GadgetHub.Api.genruntimeconfig.cache
+C:\xampp\htdocs\GadgetHub\GadgetHub.Api\obj\Debug\net9.0\ref\GadgetHub.Api.dll

@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "rpePcEDSewxzSwZhVD1DcYwlZIx+dJKrazZ+dUZLmfU=",
+  "Source": "GadgetHub.Api",
+  "BasePath": "_content/GadgetHub.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
